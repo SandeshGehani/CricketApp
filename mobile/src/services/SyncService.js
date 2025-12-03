@@ -47,8 +47,8 @@ export const SyncService = {
 
     callBackendSync: async (matchId, payload) => {
         try {
-            // Replace localhost with your computer's IP if running on real device
-            const API_URL = 'http://10.0.2.2:5000'; // 10.0.2.2 is localhost for Android Emulator
+            // Production backend URL
+            const API_URL = 'https://sandeshjoapp-130f652sx-sandeshs-projects-8399c40e.vercel.app';
             await fetch(`${API_URL}/api/match/${matchId}/sync`, {
                 method: 'POST',
                 headers: {
